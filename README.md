@@ -7,7 +7,7 @@ All content, metrics, links, skills, projects, research, education, and certific
 ## Features
 
 - **Dark-first aesthetic** with electric cyan / blue / violet accents, selective glassmorphism, subtle grid/ambient glow, and persistent **Dark / Light theme toggle**.
-- **Hero section** with animated role typing effect, profile photograph placeholder, primary CTAs (**View My Projects** & **Get In Touch**), and GitHub / LinkedIn / LeetCode links.
+- **Hero section** with animated role typing effect, profile portrait (`public/profile.jpeg`), primary CTAs (**View My Projects** & **Get In Touch**), and GitHub / LinkedIn / LeetCode links.
 - **Categorized Technical Skills** across 8 domains with honest proficiency tags (`Beginner`, `Learning`, `Resume`, `Schema`).
 - **Interactive Featured Projects** (9 verified builds) with category filtering, bespoke domain-specific SVG visuals, live demo / GitHub links, and a **Case Study modal** with problem, approach, key features, and verified benchmarks.
 - **Research & Publications** highlighting the **ICCI 2026 accepted paper** on Adaptive-Reward Deep Reinforcement Learning (ADRS) separately from ongoing 4-laptop physical-cluster work.
@@ -33,6 +33,6 @@ npm start
 
 ## Customization Checklists
 
-1. **Profile Photograph**: Place your headshot at `public/profile.jpg` and replace the placeholder box in `src/components/Hero.tsx` with `<img src="/profile.jpg" alt="Vejju Sasi Kiran Yasaswi" className="h-full w-full object-cover" />`.
+1. **Profile Photograph**: Replace `public/profile.jpeg` if you'd like to swap your headshot.
 2. **Research Paper PDF / DOI**: Add `paperUrl` in `src/data/portfolio.ts` under `RESEARCH_ITEMS` once proceedings are published.
 3. **Contact Form Delivery**: Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_WEB3FORMS_KEY` (or `NEXT_PUBLIC_CONTACT_ENDPOINT`).

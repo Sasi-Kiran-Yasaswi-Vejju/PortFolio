@@ -9,7 +9,6 @@ import {
   Mail,
   MapPin,
   Sparkles,
-  User,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { SITE_CONFIG } from "@/data/portfolio";
@@ -177,35 +176,28 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* Right column: Profile photograph placeholder card */}
+          {/* Right column: Profile photograph card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.94 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="relative mx-auto w-full max-w-[340px] lg:ml-auto lg:mr-0"
+            className="relative mx-auto w-full max-w-[360px] lg:ml-auto lg:mr-0"
           >
             {/* Outer gradient ring */}
             <div className="absolute -inset-1 rounded-[28px] bg-gradient-to-br from-cyan-400/40 via-blue-500/20 to-violet-500/40 blur-lg" />
 
-            <div className="glass-card-strong relative overflow-hidden rounded-[26px] p-5">
-              {/* Photo placeholder area (replace with <img src="/profile.jpg" ... /> when ready) */}
-              <div className="relative flex aspect-[4/4.3] w-full flex-col items-center justify-center overflow-hidden rounded-2xl border border-dashed border-[var(--border-strong)] bg-gradient-to-br from-cyan-500/10 via-blue-500/5 to-violet-500/12">
-                <div className="bg-tech-grid absolute inset-0 opacity-60" />
-
-                <div className="relative flex flex-col items-center gap-3 px-6 text-center">
-                  <div className="flex h-24 w-24 items-center justify-center rounded-full border border-[var(--border-strong)] bg-gradient-to-br from-cyan-500/20 via-blue-500/15 to-violet-500/25 shadow-inner">
-                    <span className="font-display text-3xl font-bold tracking-tight gradient-text">
-                      {SITE_CONFIG.monogram}
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)]/80 px-3 py-1 font-mono text-[11px] text-[var(--text-muted)]">
-                    <User className="h-3 w-3 text-[var(--accent-cyan)]" />
-                    <span>Profile Photo Placeholder</span>
-                  </div>
-                  <p className="text-[11px] leading-relaxed text-[var(--text-subtle)]">
-                    Drop your headshot at <code className="font-mono text-[var(--accent-cyan)]">public/profile.jpg</code> to replace.
-                  </p>
-                </div>
+            <div className="glass-card-strong relative overflow-hidden rounded-[26px] p-4">
+              {/* Portrait frame */}
+              <div className="relative aspect-[5/4.4] w-full overflow-hidden rounded-2xl border border-[var(--border-strong)]/60 bg-white shadow-inner">
+                <img
+                  src="/profile.jpeg"
+                  alt={SITE_CONFIG.name}
+                  className="h-full w-full object-cover object-[center_18%]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-slate-900/10"
+                />
               </div>
 
               {/* Verified highlight strip beneath portrait */}
