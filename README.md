@@ -1,16 +1,38 @@
-# React + Vite
+# Vejju Sasi Kiran Yasaswi — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive developer portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide React**.
 
-Currently, two official plugins are available:
+All content, metrics, links, skills, projects, research, education, and certifications are sourced strictly from `resume.pdf` and the public GitHub profile (`https://github.com/Sasi-Kiran-Yasaswi-Vejju`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Dark-first aesthetic** with electric cyan / blue / violet accents, selective glassmorphism, subtle grid/ambient glow, and persistent **Dark / Light theme toggle**.
+- **Hero section** with animated role typing effect, profile photograph placeholder, primary CTAs (**View My Projects** & **Get In Touch**), and GitHub / LinkedIn / LeetCode links.
+- **Categorized Technical Skills** across 8 domains with honest proficiency tags (`Beginner`, `Learning`, `Resume`, `Schema`).
+- **Interactive Featured Projects** (9 verified builds) with category filtering, bespoke domain-specific SVG visuals, live demo / GitHub links, and a **Case Study modal** with problem, approach, key features, and verified benchmarks.
+- **Research & Publications** highlighting the **ICCI 2026 accepted paper** on Adaptive-Reward Deep Reinforcement Learning (ADRS) separately from ongoing 4-laptop physical-cluster work.
+- **Education & Credentials** timeline and verified **Oracle AI Vector Search Certified Professional** ShareBadge link.
+- **Live GitHub Activity** integrated with the public GitHub REST API, 15-minute session caching, language distribution chart, and transparent snapshot fallback if rate-limited.
+- **Contact Section** with copy-to-clipboard email, direct channels, and validated form supporting **Web3Forms**, **Formspree / custom endpoint**, or a pre-filled `mailto:` draft fallback.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Running Locally
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open `http://localhost:3000`.
+
+## Building for Production
+
+```bash
+npm run build
+npm start
+```
+
+## Customization Checklists
+
+1. **Profile Photograph**: Place your headshot at `public/profile.jpg` and replace the placeholder box in `src/components/Hero.tsx` with `<img src="/profile.jpg" alt="Vejju Sasi Kiran Yasaswi" className="h-full w-full object-cover" />`.
+2. **Research Paper PDF / DOI**: Add `paperUrl` in `src/data/portfolio.ts` under `RESEARCH_ITEMS` once proceedings are published.
+3. **Contact Form Delivery**: Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_WEB3FORMS_KEY` (or `NEXT_PUBLIC_CONTACT_ENDPOINT`).
